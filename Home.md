@@ -5,6 +5,8 @@
 ## AI Image Label Detection
 Application URL: https://saas-assignment-439507.uc.r.appspot.com/
 
+How to create the application: https://nithishkumar16.github.io/SAAS-Application-Google-Vision-API-GCP/setup.html
+
 ## Overview:
 This project utilizes the Google Cloud Vision API to analyze images uploaded by users and detect labels that describe the contents of the image. Built with Node.js, the application processes images through an intuitive web interface. After uploading, the images are analyzed by the Vision API, which returns labels such as objects, scenes, and more, along with confidence scores. The application is deployed on Google App Engine, ensuring automatic scalability, efficient request handling, and seamless integration with Google Cloud's AI services, making it highly reliable for cloud-based image analysis without needing persistent storage.
 
