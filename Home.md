@@ -61,6 +61,15 @@ This project utilizes the Google Cloud Vision API to analyze images uploaded by 
   <img width="700" alt="image" src="https://github.com/user-attachments/assets/70d5e034-be07-4bdb-bf8e-4914bd3b581c">
 </div>
 
+## Explanation of Code:
+1.	Set up the Node.js project by creating a directory, initializing it, and installing the necessary dependencies for Express, Multer, and Google Cloud Vision API.
+2.	Write the backend code to handle image uploads, process images with the Google Cloud Vision API, and return detected labels as a response.
+3.	Create a frontend with an HTML form for image uploads and JavaScript to display the detected labels.
+4.	Configure Google App Engine by creating an app.yaml file to specify the runtime and deployment settings.
+5.	Deploy to Google App Engine using the Google Cloud SDK and access the live application via the provided URL.
+
+## State of system: Fully Working
+
 
 
 
